@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@font-face {
+    font-family: fleur;
+    src: url(../assets/font/FleurDeLeah-Regular.ttf);
+}
+@theme{
+    --font-family:fleur, 'sans-serif';
+}
